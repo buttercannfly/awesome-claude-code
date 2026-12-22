@@ -1,0 +1,18 @@
+{
+  "name": "MartLLM Claude Plugin",
+  "url": "https://martllm.com/docs/claude-plugin",
+  "description": "Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-plugin",
+    "claude-code",
+    "mcp",
+    "video",
+    "image"
+  ],
+  "affiliation": true,
+  "submitted_by": "al-global-tech",
+  "submitted_by_ai": true,
+  "agent": "openbot",
+  "added_at": "2026-12-22"
+}
