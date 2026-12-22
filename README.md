@@ -1,121 +1,55 @@
 # 🧠 Awesome Claude Code
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-94-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-94-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
+[![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of Claude Code skills, subagents, hooks, plugins, and workflows — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of Claude Code skills, subagents, hooks, plugins & workflows — essential starter picks, weekly star velocity, searchable UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **94** live-verified entries · **92** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`94` active · `92` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Pushed within last **180 days** |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**Claude Code**](https://github.com/anthropics/claude-code) | Official Anthropic agentic coding CLI for terminal workflows | ★160k | `TypeScript` |
+| [**Anthropic Skills**](https://github.com/anthropics/skills) | Official SKILL.md library for extending Claude Code with reusable workflows | ★210k | `Python` |
+| [**Ui Ux Pro Max Skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design-intelligence skill for crafting crisp, cohesive web &amp; mobile UI | ★165k | `Python · MIT` |
+| [**graphify**](https://github.com/Graphify-Labs/graphify) | Turns codebases, SQL schemas &amp; PDFs into a queryable knowledge graph | ★163k | `Python · Apache-2.0` |
+| [**Cc Switch**](https://github.com/farion1231/cc-switch) | Desktop companion for managing Claude Code, Codex &amp; multi-provider configs | ★163k | `Rust · MIT` |
+| [**ECC**](https://github.com/affaan-m/ECC) | Battle-tested agent harness with instincts, memory &amp; security hooks | ★326k | `JavaScript · MIT` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/claude-code/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-claude-code/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-claude-code \
-  --title "[Submit] Example Claude Skill" \
-  --label "submission" \
-  --body '{
-  "name": "Example Claude Skill",
-  "url": "https://github.com/example/example-claude-skill",
-  "description": "Reusable SKILL.md workflow that helps Claude Code execute a specialized engineering task.",
-  "category": "skills",
-  "tags": [
-    "claude-code",
-    "skill-md",
-    "workflow"
-  ],
-  "github": "https://github.com/example/example-claude-skill",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "claude-code"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `2026-12-22` · `#claude-code` `#desktop` `#local-first`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `2026-12-22` · `#ai-gateway` `#anthropic` `#openai`
+- [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. — `★41` · `TypeScript` · `MIT` · `2026-12-22` · `#claude-code` `#routeros` `#mikrotik`
+- [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) — 6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. — `★9` · `MIT` · `2026-12-22` · `#skills` `#linkedin` `#sales`
+- [MartLLM Claude Plugin](https://martllm.com/docs/claude-plugin) — Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. — `2026-12-22` · `#claude-plugin` `#claude-code` `#mcp`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `2026-12-21` · `#claude-code` `#skill-md` `#mcp`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `#claude-code` `#desktop` `#local-first` · `2026-12-22`
-- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#ai-gateway` `#anthropic` `#openai` · `2026-12-22`
-- [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. — `★41` · `TypeScript` · `MIT` · `#claude-code` `#routeros` `#mikrotik` · `2026-12-22`
-- [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) — 6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. — `★9` · `MIT` · `#skills` `#linkedin` `#sales` · `2026-12-22`
-- [MartLLM Claude Plugin](https://martllm.com/docs/claude-plugin) — Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. — `#claude-plugin` `#claude-code` `#mcp` · `2026-12-22`
-- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#claude-code` `#skill-md` `#mcp` · `2026-12-21`
-- [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#skill-md` · `2026-12-21`
-- [ReMynd](https://remyndai.com/) — ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `skills` | Agent Skills (SKILL.md) | 52 |
-| `subagents` | Subagents &amp; Multi-Agent Roles | 6 |
-| `hooks-commands` | Hooks, Slash Commands &amp; Automation | 6 |
-| `plugins-mcp` | Plugins &amp; MCP Integrations | 13 |
-| `claudemd-templates` | CLAUDE.md, Rules &amp; Prompts | 3 |
-| `statuslines-ui` | Statuslines, GUIs &amp; Companion Apps | 4 |
-| `workflows-guides` | Workflows, Harnesses &amp; Guides | 2 |
-| `other` | Other Claude Code Resources | 8 |
-
----
-
-## 📑 Contents
-
-- [Agent Skills (SKILL.md)](#agent-skills-skillmd) (52)
-- [Subagents & Multi-Agent Roles](#subagents-multi-agent-roles) (6)
-- [Hooks, Slash Commands & Automation](#hooks-slash-commands-automation) (6)
-- [Plugins & MCP Integrations](#plugins-mcp-integrations) (13)
-- [CLAUDE.md, Rules & Prompts](#claudemd-rules-prompts) (3)
-- [Statuslines, GUIs & Companion Apps](#statuslines-guis-companion-apps) (4)
-- [Workflows, Harnesses & Guides](#workflows-harnesses-guides) (2)
-- [Other Claude Code Resources](#other-claude-code-resources) (8)
+[Agent Skills (SKILL.md) (52)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (13)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (2)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### Agent Skills (SKILL.md)
 
@@ -237,29 +171,72 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-claude-code/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome Claude Code](https://img.shields.io/badge/Listed_in-Awesome_Claude_Code-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/claude-code/)
+```bash
+gh issue create --repo buttercannfly/awesome-claude-code \
+  --title "[Submit] Example Claude Skill" \
+  --label "submission" \
+  --body '{
+  "name": "Example Claude Skill",
+  "url": "https://github.com/example/example-claude-skill",
+  "description": "Reusable SKILL.md workflow that helps Claude Code execute a specialized engineering task.",
+  "category": "skills",
+  "tags": [
+    "claude-code",
+    "skill-md",
+    "workflow"
+  ],
+  "github": "https://github.com/example/example-claude-skill",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Pushed within last **180 days** |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/):
+
+[![Live-Verified in Awesome Claude Code](https://img.shields.io/badge/Live_Verified-Awesome_Claude_Code-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/claude-code/)
 
 ```markdown
-[![Listed in Awesome Claude Code](https://img.shields.io/badge/Listed_in-Awesome_Claude_Code-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/claude-code/)
+[![Live-Verified in Awesome Claude Code](https://img.shields.io/badge/Live_Verified-Awesome_Claude_Code-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/claude-code/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json) |
-| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json) |
-| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json) |
-| [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [Browse](https://buttercannfly.github.io/awesome/ai-skills/) | [RSS](https://buttercannfly.github.io/awesome/ai-skills/feed.xml) |
+| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | [Browse](https://buttercannfly.github.io/awesome/mcp-servers/) | [RSS](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml) |
+| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [Browse](https://buttercannfly.github.io/awesome/vibe-coding/) | [RSS](https://buttercannfly.github.io/awesome/vibe-coding/feed.xml) |
+| [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | [Browse](https://buttercannfly.github.io/awesome/ai-devtools/) | [RSS](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **94** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **94** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

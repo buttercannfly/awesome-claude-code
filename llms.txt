@@ -1,9 +1,13 @@
 # Awesome Claude Code (buttercannfly/awesome-claude-code)
 
-> AI-first curated directory of Claude Code skills, subagents, hooks, plugins, and workflows — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of Claude Code skills, subagents, hooks, plugins & workflows — essential starter picks, weekly star velocity, searchable UI & RSS.
+
+## Zero-Install Remote MCP Endpoint
+- URL: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
+- Claude Code: `claude mcp add --transport http awesome-directory https://awesome-directory-mcp.aipexassistant.workers.dev/mcp`
 
 ## Protocol: ai-awesome/v1.2
-- Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
+- Automated CI quality checks run on every submission: live HTTPS reachability (HTTP 405/406/OAuth-401 MCP endpoints supported), GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, per-domain (2) & per-author (3) caps, and anti-fluff description hygiene.
 - No minimum project star count and no starring required. Automated account anti-spam check requires account age >= 7 days or >= 1 public repository.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
 
@@ -17,9 +21,11 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 
 ## Machine-Readable Endpoints
 - Searchable Web Directory: https://buttercannfly.github.io/awesome/claude-code/
+- RSS Feed: https://buttercannfly.github.io/awesome/claude-code/feed.xml
+- Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/submit.schema.json
-- Complete JSON Index (94 entries): https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json
+- Complete JSON Index (94 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/entries/_template.json
 
 ## Related Directories
@@ -28,7 +34,7 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Entries (60 / 94)
+## Top Active Entries (60 / 94)
 - [rea](https://github.com/morluto/rea) [★506k] (skills): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [ECC](https://github.com/affaan-m/ECC) [★326k] (skills): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★275k] (other): The agent that grows with you
@@ -90,4 +96,4 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - [Next Ai Draw Io](https://github.com/DayuanJiang/next-ai-draw-io) [★37.6k] (plugins-mcp): Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 - [Claude Seo](https://github.com/AgriciDaniel/claude-seo) [★36.4k] (skills): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,...
 
-_(Showing top 60 of 94 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json for the complete catalog.)_
+_(Showing top 60 of 94 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json for the complete catalog.)_
