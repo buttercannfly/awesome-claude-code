@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 95,
+  "entry_count": 96,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2142,6 +2142,24 @@
         "claude-code",
         "advertising",
         "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "timkeeeeeen",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "maestro-ad-library-skill",
+      "name": "Maestro Ad Library Skill",
+      "url": "https://library.maestrogtm.com/skill.md",
+      "description": "A Claude Code skill for researching B2B ads. It explains which search to start with, how to broaden a search with few matches and how to find video transcripts for a creative brief.",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "advertising",
+        "research",
+        "creative-briefs"
       ],
       "affiliation": true,
       "submitted_by": "timkeeeeeen",

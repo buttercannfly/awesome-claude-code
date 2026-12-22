@@ -1,0 +1,17 @@
+{
+  "name": "Maestro Ad Library Skill",
+  "url": "https://library.maestrogtm.com/skill.md",
+  "description": "A Claude Code skill for researching B2B ads. It explains which search to start with, how to broaden a search with few matches and how to find video transcripts for a creative brief.",
+  "category": "skills",
+  "tags": [
+    "skill",
+    "advertising",
+    "research",
+    "creative-briefs"
+  ],
+  "affiliation": true,
+  "submitted_by": "timkeeeeeen",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22"
+}
