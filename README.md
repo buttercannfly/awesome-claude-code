@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-92-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-93-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **92** live-verified entries · **91** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **93** live-verified entries · **91** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -77,6 +77,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `#claude-code` `#desktop` `#local-first` · `2026-12-22`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#ai-gateway` `#anthropic` `#openai` · `2026-12-22`
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. — `★41` · `TypeScript` · `MIT` · `#claude-code` `#routeros` `#mikrotik` · `2026-12-22`
+- [MartLLM Claude Plugin](https://martllm.com/docs/claude-plugin) — Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. — `#claude-plugin` `#claude-code` `#mcp` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#claude-code` `#skill-md` `#mcp` · `2026-12-21`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#skill-md` · `2026-12-21`
 - [ReMynd](https://remyndai.com/) — ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
@@ -90,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 | `skills` | Agent Skills (SKILL.md) | 51 |
 | `subagents` | Subagents &amp; Multi-Agent Roles | 6 |
 | `hooks-commands` | Hooks, Slash Commands &amp; Automation | 6 |
-| `plugins-mcp` | Plugins &amp; MCP Integrations | 12 |
+| `plugins-mcp` | Plugins &amp; MCP Integrations | 13 |
 | `claudemd-templates` | CLAUDE.md, Rules &amp; Prompts | 3 |
 | `statuslines-ui` | Statuslines, GUIs &amp; Companion Apps | 4 |
 | `workflows-guides` | Workflows, Harnesses &amp; Guides | 2 |
@@ -103,7 +104,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [Agent Skills (SKILL.md)](#agent-skills-skillmd) (51)
 - [Subagents & Multi-Agent Roles](#subagents-multi-agent-roles) (6)
 - [Hooks, Slash Commands & Automation](#hooks-slash-commands-automation) (6)
-- [Plugins & MCP Integrations](#plugins-mcp-integrations) (12)
+- [Plugins & MCP Integrations](#plugins-mcp-integrations) (13)
 - [CLAUDE.md, Rules & Prompts](#claudemd-rules-prompts) (3)
 - [Statuslines, GUIs & Companion Apps](#statuslines-guis-companion-apps) (4)
 - [Workflows, Harnesses & Guides](#workflows-harnesses-guides) (2)
@@ -201,6 +202,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. — `★41` · `TypeScript` · `MIT` · `#claude-code` `#routeros` `#mikrotik`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#claude-code` `#skill-md` `#mcp`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#skill-md`
+- [MartLLM Claude Plugin](https://martllm.com/docs/claude-plugin) — Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. — `#claude-plugin` `#claude-code` `#mcp`
 
 ### CLAUDE.md, Rules & Prompts
 
@@ -258,4 +260,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **92** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **93** · Updated: 2026-12-22_
