@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 94,
+  "entry_count": 95,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2130,6 +2130,24 @@
       "pushed_at": "2026-12-21",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "maestro-ad-library-mcp",
+      "name": "Maestro Ad Library MCP",
+      "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+      "description": "Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches.",
+      "category": "plugins-mcp",
+      "tags": [
+        "mcp",
+        "claude-code",
+        "advertising",
+        "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "timkeeeeeen",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "martllm-claude-plugin",

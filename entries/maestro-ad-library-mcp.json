@@ -1,0 +1,17 @@
+{
+  "name": "Maestro Ad Library MCP",
+  "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+  "description": "Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches.",
+  "category": "plugins-mcp",
+  "tags": [
+    "mcp",
+    "claude-code",
+    "advertising",
+    "research"
+  ],
+  "affiliation": true,
+  "submitted_by": "timkeeeeeen",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22"
+}
