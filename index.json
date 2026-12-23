@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 96,
-  "updated_at": "2026-12-22",
+  "entry_count": 97,
+  "updated_at": "2026-12-23",
   "entries": [
     {
       "slug": "rea",
@@ -2084,6 +2084,29 @@
       "stars": 6,
       "pushed_at": "2026-12-19",
       "language": "TypeScript"
+    },
+    {
+      "slug": "viewlify-tiktok-skills",
+      "name": "Viewlify TikTok Skills",
+      "url": "https://github.com/benjaminb10/viewlify-mcp",
+      "description": "Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds.",
+      "category": "skills",
+      "tags": [
+        "skills",
+        "plugin",
+        "tiktok",
+        "social-media",
+        "marketing"
+      ],
+      "github": "https://github.com/benjaminb10/viewlify-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "benjaminb10",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-06",
+      "stars": 1
     },
     {
       "slug": "awesome-submitter-skill",
