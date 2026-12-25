@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 97,
-  "updated_at": "2026-12-23",
+  "entry_count": 98,
+  "updated_at": "2026-12-25",
   "entries": [
     {
       "slug": "rea",
@@ -2084,6 +2084,29 @@
       "stars": 6,
       "pushed_at": "2026-12-19",
       "language": "TypeScript"
+    },
+    {
+      "slug": "remembrance",
+      "name": "Remembrance",
+      "url": "https://remembrance.dev/docs/remembrancer#opt-plugin",
+      "description": "DreamArk's Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "memory",
+        "skills",
+        "mcp",
+        "plugin"
+      ],
+      "github": "https://github.com/DreamArkInc/remembrance-skills",
+      "affiliation": true,
+      "submitted_by": "dimaPaperClip",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-15",
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "Apache-2.0"
     },
     {
       "slug": "viewlify-tiktok-skills",
