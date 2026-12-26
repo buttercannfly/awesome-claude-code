@@ -35,6 +35,7 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
 ## Top Active Entries (60 / 101)
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) [★2] (plugins-mcp): Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents.
 - [rea](https://github.com/morluto/rea) [★506k] (skills): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [ECC](https://github.com/affaan-m/ECC) [★326k] (skills): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★275k] (other): The agent that grows with you
@@ -94,6 +95,5 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - [Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) [★38.4k] (skills): Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) [★37.9k] (skills): 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code,...
 - [Next Ai Draw Io](https://github.com/DayuanJiang/next-ai-draw-io) [★37.6k] (plugins-mcp): Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
-- [Claude Seo](https://github.com/AgriciDaniel/claude-seo) [★36.4k] (skills): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,...
 
 _(Showing top 60 of 101 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json for the complete catalog.)_
