@@ -1,0 +1,22 @@
+{
+  "name": "Overdrive Lab for Claude Code",
+  "url": "https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md",
+  "description": "MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth.",
+  "category": "skills",
+  "tags": [
+    "claude-code",
+    "skill-md",
+    "social-media",
+    "oauth"
+  ],
+  "github": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "smg-agent-ops[bot]",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-12-10",
+  "stars": 0,
+  "language": "JavaScript"
+}

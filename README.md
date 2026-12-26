@@ -1,6 +1,6 @@
 # 🧠 Awesome Claude Code
 
-[![Entries](https://img.shields.io/badge/verified_entries-99-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-100-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`99` active · `95` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`100` active · `96` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/claude-code/feed.xml))
 
+- [Overdrive Lab for Claude Code](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md) — MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#claude-code` `#skill-md` `#social-media`
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) — Claude Code plugin with six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data: weekly report, traffic drops, indexing audit. — `★2` · `MIT` · `2026-12-25` · `#seo` `#skills` `#mcp`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-plugin) — DreamArk's Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-25` · `#claude-code` `#memory` `#skills`
 - [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp) — Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. — `★1` · `MIT` · `2026-12-23` · `#skills` `#plugin` `#tiktok`
 - [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `2026-12-22` · `#claude-code` `#desktop` `#local-first`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `2026-12-22` · `#ai-gateway` `#anthropic` `#openai`
-- [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. — `★41` · `TypeScript` · `MIT` · `2026-12-22` · `#claude-code` `#routeros` `#mikrotik`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Agent Skills (SKILL.md) (54)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (16)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (2)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
+[Agent Skills (SKILL.md) (55)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (16)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (2)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
@@ -106,6 +106,7 @@
 - [Heizi Shuohua](https://github.com/buttercannfly/heizi-shuohua) — Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and retro report cards. — `★6` · `TypeScript` · `MIT` · `#skill-md` `#review` `#audit`
 - [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp) — Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. — `★1` · `MIT` · `#skills` `#plugin` `#tiktok`
 - [awesome-submitter-skill](https://github.com/buttercannfly/awesome-submitter-skill) — Agent Skill (SKILL.md) with a zero-dependency CLI to audit GitHub awesome-list PR merge velocity, backlog, and rules before submitting. — `★0` · `JavaScript` · `MIT` · `#skill-md` `#awesome-list` `#audit`
+- [Overdrive Lab for Claude Code](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md) — MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `#claude-code` `#skill-md` `#social-media`
 - [Maestro Ad Library Skill](https://library.maestrogtm.com/skill.md) — A Claude Code skill for researching B2B ads. It explains which search to start with, how to broaden a search with few matches and how to find video transcripts for a creative brief. — `#skill` `#advertising` `#research`
 
 ### Subagents & Multi-Agent Roles
@@ -244,4 +245,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **99** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **100** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
