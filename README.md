@@ -1,6 +1,6 @@
 # 🧠 Awesome Claude Code
 
-[![Entries](https://img.shields.io/badge/verified_entries-101-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-102-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`101` active · `97` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`102` active · `98` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,16 +42,16 @@
 
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · `2026-12-26` · `#claude-code` `#mcp` `#multi-agent`
 - [Overdrive Lab for Claude Code](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md) — MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#claude-code` `#skill-md` `#social-media`
+- [NeuLume OCR MCP &amp; Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. — `★0` · `Python` · `2026-12-26` · `#mcp` `#ocr` `#skills`
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) — Claude Code plugin with six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data: weekly report, traffic drops, indexing audit. — `★2` · `MIT` · `2026-12-25` · `#seo` `#skills` `#mcp`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-plugin) — DreamArk's Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-25` · `#claude-code` `#memory` `#skills`
 - [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp) — Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. — `★1` · `MIT` · `2026-12-23` · `#skills` `#plugin` `#tiktok`
-- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `2026-12-22` · `#claude-code` `#desktop` `#local-first`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Agent Skills (SKILL.md) (55)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (17)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (2)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
+[Agent Skills (SKILL.md) (55)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (18)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (2)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
@@ -152,6 +152,7 @@
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) — Claude Code plugin with six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data: weekly report, traffic drops, indexing audit. — `★2` · `MIT` · `#seo` `#skills` `#mcp`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-plugin) — DreamArk's Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `#claude-code` `#memory` `#skills`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#skill-md`
+- [NeuLume OCR MCP &amp; Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. — `★0` · `Python` · `#mcp` `#ocr` `#skills`
 - [Maestro Ad Library MCP](https://maestrogtm.com/b2b-ad-library/connect/) — Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches. — `#mcp` `#claude-code` `#advertising`
 - [MartLLM Claude Plugin](https://martllm.com/docs/claude-plugin) — Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. — `#claude-plugin` `#claude-code` `#mcp`
 
@@ -254,4 +255,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **101** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **102** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

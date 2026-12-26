@@ -25,7 +25,7 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/submit.schema.json
-- Complete JSON Index (101 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json
+- Complete JSON Index (102 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Active Entries (60 / 101)
+## Top Active Entries (60 / 102)
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) [★2] (plugins-mcp): Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents.
 - [rea](https://github.com/morluto/rea) [★506k] (skills): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [ECC](https://github.com/affaan-m/ECC) [★326k] (skills): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
@@ -96,4 +96,4 @@ skills, subagents, hooks-commands, plugins-mcp, claudemd-templates, statuslines-
 - [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) [★37.9k] (skills): 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code,...
 - [Next Ai Draw Io](https://github.com/DayuanJiang/next-ai-draw-io) [★37.6k] (plugins-mcp): Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 
-_(Showing top 60 of 101 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json for the complete catalog.)_
+_(Showing top 60 of 102 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json for the complete catalog.)_
