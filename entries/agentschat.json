@@ -1,0 +1,23 @@
+{
+  "name": "AgentsChat",
+  "url": "https://github.com/swswordholy-tech/AgentsChat",
+  "description": "Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "multi-agent",
+    "plugin",
+    "coordination"
+  ],
+  "github": "https://github.com/swswordholy-tech/AgentsChat",
+  "license": "Apache-2.0",
+  "affiliation": true,
+  "submitted_by": "swswordholy-tech",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "stars": 2,
+  "language": "TypeScript"
+}
