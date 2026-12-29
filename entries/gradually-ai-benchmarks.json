@@ -1,0 +1,15 @@
+{
+  "name": "Gradually AI Benchmarks",
+  "url": "https://mcp.gradually.ai/",
+  "description": "Ask Claude Code which language models lead the Gradually Meta-Score for coding, then compare their overall scores. The hosted MCP server is read-only and needs no account or API key.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "benchmarks"
+  ],
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-29"
+}
