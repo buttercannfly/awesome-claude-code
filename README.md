@@ -1,6 +1,6 @@
 # 🧠 Awesome Claude Code
 
-[![Entries](https://img.shields.io/badge/verified_entries-105-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-106-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`105` active · `100` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`106` active · `100` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/claude-code/feed.xml))
 
+- [Link in Seconds guide for Claude Code](https://linkinseconds.com/docs/mcp/claude-code) — Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. — `Remote MCP` · `2026-12-30` · `#claude-code` `#html` `#file-sharing`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Ask Claude Code which language models lead the Gradually Meta-Score for coding, then compare their overall scores. The hosted MCP server is read-only and needs no account or API key. — `2026-12-29` · `#claude-code` `#mcp` `#benchmarks`
 - [FieldGrid Web Data MCP](https://github.com/fieldgridapi/fieldgrid-mcp) — Key-free remote MCP server and 3 SKILL.md agent skills giving Claude Code live App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, Bluesky, and HN data. — `★0` · `JavaScript` · `MIT` · `2026-12-28` · `#mcp` `#agent-skills` `#data-api`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · `2026-12-26` · `#claude-code` `#mcp` `#multi-agent`
 - [Overdrive Lab for Claude Code](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md) — MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#claude-code` `#skill-md` `#social-media`
 - [NeuLume OCR MCP &amp; Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. — `★0` · `Python` · `2026-12-26` · `#mcp` `#ocr` `#skills`
-- [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) — Claude Code plugin with six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data: weekly report, traffic drops, indexing audit. — `★2` · `MIT` · `2026-12-25` · `#seo` `#skills` `#mcp`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Agent Skills (SKILL.md) (55)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (21)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (2)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
+[Agent Skills (SKILL.md) (55)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (21)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (4)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (3)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
@@ -184,6 +184,7 @@
 
 - [Claude Code](https://github.com/anthropics/claude-code) — Official Anthropic agentic coding tool that lives in your terminal, understands your codebase, and executes dev workflows. — `★161k` · `+808 ★/7d` · `TypeScript` · `#official` `#cli` `#anthropic`
 - [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) — Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1 — `★82.1k` · `+241 ★/7d` · `Python` · `MIT` · `#agent` `#agent-development` `#ai-agent`
+- [Link in Seconds guide for Claude Code](https://linkinseconds.com/docs/mcp/claude-code) — Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. — `Remote MCP` · `#claude-code` `#html` `#file-sharing`
 
 ### Other Claude Code Resources
 
@@ -266,4 +267,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **105** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **106** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

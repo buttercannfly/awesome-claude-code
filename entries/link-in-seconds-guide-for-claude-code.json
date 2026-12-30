@@ -1,0 +1,17 @@
+{
+  "name": "Link in Seconds guide for Claude Code",
+  "url": "https://linkinseconds.com/docs/mcp/claude-code",
+  "description": "Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files.",
+  "category": "workflows-guides",
+  "tags": [
+    "claude-code",
+    "html",
+    "file-sharing",
+    "guide"
+  ],
+  "affiliation": true,
+  "submitted_by": "sunnyRK",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-30"
+}

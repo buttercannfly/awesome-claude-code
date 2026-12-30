@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 105,
-  "updated_at": "2026-12-29",
+  "entry_count": 106,
+  "updated_at": "2026-12-30",
   "entries": [
     {
       "slug": "rea",
@@ -2557,6 +2557,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-29"
+    },
+    {
+      "slug": "link-in-seconds-guide-for-claude-code",
+      "name": "Link in Seconds guide for Claude Code",
+      "url": "https://linkinseconds.com/docs/mcp/claude-code",
+      "description": "Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files.",
+      "category": "workflows-guides",
+      "tags": [
+        "claude-code",
+        "html",
+        "file-sharing",
+        "guide"
+      ],
+      "affiliation": true,
+      "submitted_by": "sunnyRK",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-30"
     },
     {
       "slug": "maestro-ad-library-mcp",
