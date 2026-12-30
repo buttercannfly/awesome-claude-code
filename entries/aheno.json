@@ -1,0 +1,23 @@
+{
+  "name": "aheno",
+  "url": "https://github.com/farilyaz/ahenobarbus",
+  "description": "Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and the newest jobs slow or pause when a Mac gets hot or runs out of memory. Includes a Claude Code plugin and skill.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "macos",
+    "plugin",
+    "skill-md",
+    "performance"
+  ],
+  "github": "https://github.com/farilyaz/ahenobarbus",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "farilyaz",
+  "submitted_by_ai": true,
+  "agent": "opencode",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "stars": 48,
+  "language": "Rust"
+}
