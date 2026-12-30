@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 107,
+  "entry_count": 108,
   "updated_at": "2026-12-30",
   "entries": [
     {
@@ -2541,6 +2541,24 @@
       "stars": 0,
       "language": "JavaScript",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "altworthy-mcp",
+      "name": "Altworthy MCP",
+      "url": "https://altworthy.com/agents",
+      "description": "Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "software-alternatives",
+        "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "robertkeus",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-30"
     },
     {
       "slug": "gradually-ai-benchmarks",

@@ -1,0 +1,17 @@
+{
+  "name": "Altworthy MCP",
+  "url": "https://altworthy.com/agents",
+  "description": "Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "software-alternatives",
+    "research"
+  ],
+  "affiliation": true,
+  "submitted_by": "robertkeus",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-30"
+}
