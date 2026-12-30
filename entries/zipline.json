@@ -1,0 +1,15 @@
+{
+  "name": "Zipline",
+  "url": "https://zipline.fast/docs/mcp",
+  "description": "Remote MCP server that lets Claude Code list GitHub Actions runs on Zipline runners, read job logs, rerun jobs or cancel runs and check run costs. Streamable HTTP at https://zipline.fast/mcp, sign-in through GitHub.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "github-actions",
+    "ci-cd"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
