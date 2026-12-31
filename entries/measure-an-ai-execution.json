@@ -1,0 +1,20 @@
+{
+  "name": "Measure an AI execution",
+  "url": "https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution",
+  "description": "Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value.",
+  "category": "skills",
+  "tags": [
+    "agent-skills",
+    "evaluation"
+  ],
+  "github": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "affiliation": true,
+  "submitted_by": "Neomundi-Labs",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-31",
+  "pushed_at": "2026-12-25",
+  "stars": 0,
+  "language": "JavaScript",
+  "license": "MIT"
+}
