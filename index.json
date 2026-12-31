@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 109,
-  "updated_at": "2026-12-30",
+  "entry_count": 110,
+  "updated_at": "2026-12-31",
   "entries": [
     {
       "slug": "rea",
@@ -2497,6 +2497,27 @@
       "stars": 0,
       "language": "Python",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "claude-code-breaking-changes",
+      "name": "Claude Code Breaking Changes",
+      "url": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "description": "Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes.",
+      "category": "skills",
+      "tags": [
+        "claude-code",
+        "plugin",
+        "skill",
+        "breaking-changes",
+        "changelog"
+      ],
+      "github": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "license": "MIT",
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-30",
+      "stars": 0
     },
     {
       "slug": "fieldgrid-web-data-mcp",

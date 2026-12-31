@@ -1,0 +1,20 @@
+{
+  "name": "Claude Code Breaking Changes",
+  "url": "https://github.com/whereisdw/claude-code-breaking-changes",
+  "description": "Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes.",
+  "category": "skills",
+  "tags": [
+    "claude-code",
+    "plugin",
+    "skill",
+    "breaking-changes",
+    "changelog"
+  ],
+  "github": "https://github.com/whereisdw/claude-code-breaking-changes",
+  "license": "MIT",
+  "submitted_by": "whereisdw",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-31",
+  "pushed_at": "2026-12-30",
+  "stars": 0
+}
