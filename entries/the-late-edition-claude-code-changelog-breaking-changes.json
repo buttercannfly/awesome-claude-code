@@ -1,0 +1,16 @@
+{
+  "name": "The Late Edition — Claude Code Changelog & Breaking Changes",
+  "url": "https://lidnight.app/en/intel/claude-code.html",
+  "description": "Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release.",
+  "category": "workflows-guides",
+  "tags": [
+    "claude-code",
+    "changelog",
+    "breaking-changes",
+    "reference",
+    "versions"
+  ],
+  "submitted_by": "whereisdw",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-31"
+}

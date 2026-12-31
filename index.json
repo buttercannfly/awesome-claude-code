@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 110,
+  "entry_count": 111,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2707,6 +2707,23 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-21",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "the-late-edition-claude-code-changelog-breaking-changes",
+      "name": "The Late Edition — Claude Code Changelog & Breaking Changes",
+      "url": "https://lidnight.app/en/intel/claude-code.html",
+      "description": "Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release.",
+      "category": "workflows-guides",
+      "tags": [
+        "claude-code",
+        "changelog",
+        "breaking-changes",
+        "reference",
+        "versions"
+      ],
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31"
     },
     {
       "slug": "zipline",
