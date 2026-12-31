@@ -1,6 +1,6 @@
 # 🧠 Awesome Claude Code
 
-[![Entries](https://img.shields.io/badge/verified_entries-113-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-114-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`113` active · `103` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`114` active · `104` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/claude-code/feed.xml))
 
+- [ward](https://github.com/whereisdw/ward) — Read-only Rust CLI and Claude Code plugin that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `2026-12-31` · `#claude-code` `#security` `#audit`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#plugin` `#skill`
 - [claude-kk](https://github.com/kk43994/claude-kk) — Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#desktop` `#setup`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. — `2026-12-31` · `#claude-code` `#mcp` `#marketing-analytics`
 - [The Late Edition — Claude Code Changelog &amp; Breaking Changes](https://lidnight.app/en/intel/claude-code.html) — Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release. — `2026-12-31` · `#claude-code` `#changelog` `#breaking-changes`
 - [aheno](https://github.com/farilyaz/ahenobarbus) — Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and the newest jobs slow or pause when a Mac gets hot or runs out of memory. Includes a Claude Code plugin and skill. — `★48` · `Rust` · `MIT` · `2026-12-30` · `#claude-code` `#macos` `#plugin`
-- [Altworthy MCP](https://altworthy.com/agents) — Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key. — `2026-12-30` · `#claude-code` `#mcp` `#software-alternatives`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Agent Skills (SKILL.md) (56)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (25)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (5)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (4)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
+[Agent Skills (SKILL.md) (56)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (26)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (5)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (4)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
@@ -161,6 +161,7 @@
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. — `★41` · `TypeScript` · `MIT` · `#claude-code` `#routeros` `#mikrotik`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★7` · `+1 ★/7d` · `CC-BY-4.0` · `#claude-code` `#skill-md` `#mcp`
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) — Claude Code plugin with six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data: weekly report, traffic drops, indexing audit. — `★2` · `MIT` · `#seo` `#skills` `#mcp`
+- [ward](https://github.com/whereisdw/ward) — Read-only Rust CLI and Claude Code plugin that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `#claude-code` `#security` `#audit`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-plugin) — DreamArk's Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `#claude-code` `#memory` `#skills`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#skill-md`
 - [FieldGrid Web Data MCP](https://github.com/fieldgridapi/fieldgrid-mcp) — Key-free remote MCP server and 3 SKILL.md agent skills giving Claude Code live App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, Bluesky, and HN data. — `★0` · `JavaScript` · `MIT` · `#mcp` `#agent-skills` `#data-api`
@@ -274,4 +275,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **113** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **114** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

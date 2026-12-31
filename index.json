@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 113,
+  "entry_count": 114,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2401,6 +2401,30 @@
       "added_at": "2026-12-25",
       "pushed_at": "2026-12-25",
       "stars": 2
+    },
+    {
+      "slug": "ward",
+      "name": "ward",
+      "url": "https://github.com/whereisdw/ward",
+      "description": "Read-only Rust CLI and Claude Code plugin that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "security",
+        "audit",
+        "rust",
+        "cli"
+      ],
+      "github": "https://github.com/whereisdw/ward",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "stars": 2,
+      "language": "Rust"
     },
     {
       "slug": "remembrance",
