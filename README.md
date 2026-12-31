@@ -1,6 +1,6 @@
 # 🧠 Awesome Claude Code
 
-[![Entries](https://img.shields.io/badge/verified_entries-112-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-113-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`112` active · `103` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`113` active · `103` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -50,16 +50,16 @@
 
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#plugin` `#skill`
 - [claude-kk](https://github.com/kk43994/claude-kk) — Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#desktop` `#setup`
+- [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. — `2026-12-31` · `#claude-code` `#mcp` `#marketing-analytics`
 - [The Late Edition — Claude Code Changelog &amp; Breaking Changes](https://lidnight.app/en/intel/claude-code.html) — Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release. — `2026-12-31` · `#claude-code` `#changelog` `#breaking-changes`
 - [aheno](https://github.com/farilyaz/ahenobarbus) — Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and the newest jobs slow or pause when a Mac gets hot or runs out of memory. Includes a Claude Code plugin and skill. — `★48` · `Rust` · `MIT` · `2026-12-30` · `#claude-code` `#macos` `#plugin`
 - [Altworthy MCP](https://altworthy.com/agents) — Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key. — `2026-12-30` · `#claude-code` `#mcp` `#software-alternatives`
-- [Link in Seconds guide for Claude Code](https://linkinseconds.com/docs/mcp/claude-code) — Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. — `Remote MCP` · `2026-12-30` · `#claude-code` `#html` `#file-sharing`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Agent Skills (SKILL.md) (56)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (24)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (5)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (4)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
+[Agent Skills (SKILL.md) (56)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (25)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (5)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (4)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
@@ -167,6 +167,7 @@
 - [NeuLume OCR MCP &amp; Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. — `★0` · `Python` · `#mcp` `#ocr` `#skills`
 - [Altworthy MCP](https://altworthy.com/agents) — Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key. — `#claude-code` `#mcp` `#software-alternatives`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Ask Claude Code which language models lead the Gradually Meta-Score for coding, then compare their overall scores. The hosted MCP server is read-only and needs no account or API key. — `#claude-code` `#mcp` `#benchmarks`
+- [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. — `#claude-code` `#mcp` `#marketing-analytics`
 - [Maestro Ad Library MCP](https://maestrogtm.com/b2b-ad-library/connect/) — Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches. — `#mcp` `#claude-code` `#advertising`
 - [MartLLM Claude Plugin](https://martllm.com/docs/claude-plugin) — Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. — `#claude-plugin` `#claude-code` `#mcp`
 - [Zipline](https://zipline.fast/docs/mcp) — Remote MCP server that lets Claude Code list GitHub Actions runs on Zipline runners, read job logs, rerun jobs or cancel runs and check run costs. Streamable HTTP at https://zipline.fast/mcp, sign-in through GitHub. — `Remote MCP` · `#claude-code` `#mcp` `#github-actions`
@@ -273,4 +274,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **112** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **113** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

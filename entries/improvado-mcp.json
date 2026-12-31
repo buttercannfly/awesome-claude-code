@@ -3,8 +3,15 @@
   "url": "https://improvado.io/docs-section-topic/improvado-mcp",
   "description": "Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth.",
   "category": "plugins-mcp",
-  "tags": ["claude-code", "mcp", "marketing-analytics", "oauth"],
+  "tags": [
+    "claude-code",
+    "mcp",
+    "marketing-analytics",
+    "oauth"
+  ],
   "affiliation": true,
+  "submitted_by": "kommaks-i",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2026-12-31"
 }

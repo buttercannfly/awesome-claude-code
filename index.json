@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 112,
+  "entry_count": 113,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2641,6 +2641,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-29"
+    },
+    {
+      "slug": "improvado-mcp",
+      "name": "Improvado MCP",
+      "url": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "description": "Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "marketing-analytics",
+        "oauth"
+      ],
+      "affiliation": true,
+      "submitted_by": "kommaks-i",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-31"
     },
     {
       "slug": "link-in-seconds-guide-for-claude-code",
