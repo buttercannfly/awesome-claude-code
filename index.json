@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 116,
+  "entry_count": 117,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -2693,6 +2693,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-30"
+    },
+    {
+      "slug": "eventtia-mcp",
+      "name": "Eventtia MCP",
+      "url": "https://www.eventtia.com/mcp-server/",
+      "description": "Hosted MCP server that lets Claude Code manage Eventtia events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth; requires an Eventtia account.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "events",
+        "oauth"
+      ],
+      "affiliation": true,
+      "submitted_by": "eventtia-tech",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "gradually-ai-benchmarks",

@@ -1,6 +1,6 @@
 # 🧠 Awesome Claude Code
 
-[![Entries](https://img.shields.io/badge/verified_entries-116-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-117-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/claude-code/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/claude-code/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/claude-code/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`116` active · `106` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`117` active · `106` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,17 +49,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/claude-code/feed.xml))
 
 - [Robosled](https://github.com/robosled/robosled) — Memory-aware queue for the heavy commands of parallel coding agents: each test run or build waits until the RAM it needed before is free. Claude Code, Codex and others; macOS, Linux, WSL2. — `★4` · `Rust` · `MIT` · `2027-01-01` · `#claude-code` `#plugin` `#test-runner`
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Hosted MCP server that lets Claude Code manage Eventtia events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth; requires an Eventtia account. — `2027-01-01` · `#claude-code` `#mcp` `#events`
 - [ward](https://github.com/whereisdw/ward) — Read-only Rust CLI and Claude Code plugin that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `2026-12-31` · `#claude-code` `#security` `#audit`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#plugin` `#skill`
 - [claude-kk](https://github.com/kk43994/claude-kk) — Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#desktop` `#setup`
 - [Measure an AI execution](https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution) — Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/neomundi-io/neomundi-measurement-mcp) · `2026-12-31` · `#agent-skills` `#evaluation`
-- [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. — `2026-12-31` · `#claude-code` `#mcp` `#marketing-analytics`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Agent Skills (SKILL.md) (57)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (27)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (5)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (4)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
+[Agent Skills (SKILL.md) (57)](#agent-skills-skillmd) · [Subagents & Multi-Agent Roles (6)](#subagents-multi-agent-roles) · [Hooks, Slash Commands & Automation (6)](#hooks-slash-commands-automation) · [Plugins & MCP Integrations (28)](#plugins-mcp-integrations) · [CLAUDE.md, Rules & Prompts (3)](#claudemd-rules-prompts) · [Statuslines, GUIs & Companion Apps (5)](#statuslines-guis-companion-apps) · [Workflows, Harnesses & Guides (4)](#workflows-harnesses-guides) · [Other Claude Code Resources (8)](#other-claude-code-resources)
 
 ---
 
@@ -169,6 +169,7 @@
 - [FieldGrid Web Data MCP](https://github.com/fieldgridapi/fieldgrid-mcp) — Key-free remote MCP server and 3 SKILL.md agent skills giving Claude Code live App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, Bluesky, and HN data. — `★0` · `JavaScript` · `MIT` · `#mcp` `#agent-skills` `#data-api`
 - [NeuLume OCR MCP &amp; Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. — `★0` · `Python` · `#mcp` `#ocr` `#skills`
 - [Altworthy MCP](https://altworthy.com/agents) — Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key. — `#claude-code` `#mcp` `#software-alternatives`
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Hosted MCP server that lets Claude Code manage Eventtia events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth; requires an Eventtia account. — `#claude-code` `#mcp` `#events`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Ask Claude Code which language models lead the Gradually Meta-Score for coding, then compare their overall scores. The hosted MCP server is read-only and needs no account or API key. — `#claude-code` `#mcp` `#benchmarks`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. — `#claude-code` `#mcp` `#marketing-analytics`
 - [Maestro Ad Library MCP](https://maestrogtm.com/b2b-ad-library/connect/) — Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches. — `#mcp` `#claude-code` `#advertising`
@@ -277,4 +278,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **116** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **117** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

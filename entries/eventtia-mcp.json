@@ -10,6 +10,8 @@
     "oauth"
   ],
   "affiliation": true,
+  "submitted_by": "eventtia-tech",
   "submitted_by_ai": true,
-  "agent": "grok-bot"
+  "agent": "grok-bot",
+  "added_at": "2027-01-01"
 }
