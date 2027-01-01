@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 115,
-  "updated_at": "2026-12-31",
+  "entry_count": 116,
+  "updated_at": "2027-01-01",
   "entries": [
     {
       "slug": "rea",
@@ -2355,6 +2355,29 @@
       "pushed_at": "2026-12-19",
       "language": "TypeScript",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "robosled",
+      "name": "Robosled",
+      "url": "https://github.com/robosled/robosled",
+      "description": "Memory-aware queue for the heavy commands of parallel coding agents: each test run or build waits until the RAM it needed before is free. Claude Code, Codex and others; macOS, Linux, WSL2.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "plugin",
+        "test-runner",
+        "memory",
+        "cli"
+      ],
+      "github": "https://github.com/robosled/robosled",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Nezhinskiy",
+      "submitted_by_ai": false,
+      "added_at": "2027-01-01",
+      "pushed_at": "2026-12-27",
+      "stars": 4,
+      "language": "Rust"
     },
     {
       "slug": "agentschat",
