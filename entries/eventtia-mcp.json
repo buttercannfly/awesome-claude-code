@@ -1,0 +1,15 @@
+{
+  "name": "Eventtia MCP",
+  "url": "https://www.eventtia.com/mcp-server/",
+  "description": "Hosted MCP server that lets Claude Code manage Eventtia events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth; requires an Eventtia account.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "events",
+    "oauth"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
