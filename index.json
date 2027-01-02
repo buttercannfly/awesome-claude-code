@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 117,
-  "updated_at": "2027-01-01",
+  "entry_count": 118,
+  "updated_at": "2027-01-02",
   "entries": [
     {
       "slug": "rea",
@@ -2448,6 +2448,27 @@
       "pushed_at": "2026-12-31",
       "stars": 2,
       "language": "Rust"
+    },
+    {
+      "slug": "bulkpublish",
+      "name": "BulkPublish",
+      "url": "https://www.bulkpublish.com/integrations/claude/",
+      "description": "Claude Code plugin with a hosted MCP server and 38 skills for scheduling, publishing and measuring social media posts on 15 networks from a BulkPublish account. The toolkit is MIT-licensed and the service has a free plan.",
+      "category": "plugins-mcp",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "social-media",
+        "scheduling"
+      ],
+      "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "azeemkafridi",
+      "submitted_by_ai": true,
+      "added_at": "2027-01-02",
+      "pushed_at": "2026-12-30",
+      "stars": 1
     },
     {
       "slug": "remembrance",
